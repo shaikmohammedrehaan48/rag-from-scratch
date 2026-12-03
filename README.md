@@ -10,7 +10,7 @@ Most tutorials hide the logic behind frameworks. This project shows every step c
 2. **Embed:** Convert chunks + question into vectors using `sentence-transformers` (all-MiniLM-L6-v2)
 3. **Retrieve:** Find best chunk using Cosine Similarity
 4. **Augment:** Build prompt as `Context: {best_chunk} + Question: {question}`
-5. **Generate:** Send prompt to Gemini LLM, get 1-sentence answer
+5. **Generate:** Send prompt to Groq LLM, get 1-sentence answer
 
 ## Key Learning: No Hallucination
 
@@ -33,13 +33,13 @@ Because the prompt says `Answer using ONLY the context`, the model does not make
 - Python
 - sentence-transformers
 - scikit-learn (cosine_similarity)
-- Google Gemini API
+- Groq API (Llama model)
 - python-dotenv for API keys
 
 ## How To Run
 
 1. Clone repo
-2. Create `.env` file: `GEMINI_API_KEY=your_key_here`
+2. Create `.env` file: `GROQ_API_KEY=your_key_here`
 3. Install: `pip install -r requirements.txt`
 4. Run notebook `rag-from-scratch.ipynb`
 5. Change `question` variable and ask anything
@@ -48,3 +48,4 @@ Because the prompt says `Answer using ONLY the context`, the model does not make
 - Augment is just pasting the chunk inside the prompt — no magic
 - `f"""..."""` is how we inject context + question into prompt
 - Good RAG says "I don't know" when answer is not in doc
+- Groq gives super fast inference for RAG
