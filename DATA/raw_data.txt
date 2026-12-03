@@ -1,0 +1,4 @@
+Project Nebula Launch Date: November 14, 2026.
+Remote Work Policy: Employees are allowed up to 3 remote days per week, except on Tuesdays which are mandatory in-office collaboration days.
+Expense Limit: Meals during business travel are capped at ₹2,500 per day. Alcohol is not reimbursable.
+EOF
